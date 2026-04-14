@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 数据文件夹，如果不想上传数据就取消注释
+1D-CNN_data/
+chongjie_data/
+kn5_de_data/
+pyg_data/
+pyg5_data/
+pyg5_plv_data/
+stride12_de_data/
+
+# 常见模型和结果
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.mat
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/

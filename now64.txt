@@ -1,0 +1,386 @@
+
+>>>开始5折交叉验证...
+检测到 24 位受试者: [ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24]
+
+========================================
+   正在进行第 1 / 5 折训练
+========================================
+Train Subjects (19): [ 2  3  4  5  6  7  8 10 11 13 14 15 16 18 20 21 22 23 24]
+Val Subjects   (5): [ 1  9 12 17 19]
+   自动计算出的 Loss 权重为: Pre=1.2338, Post=0.8407
+Fold 1 | Epoch: 001 | Loss: 0.6434 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+   >>> Fold 1 新高分! F1: 0.3750 (Acc: 60.00%)
+Fold 1 | Epoch: 002 | Loss: 0.6063 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+Fold 1 | Epoch: 003 | Loss: 0.5929 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+Fold 1 | Epoch: 004 | Loss: 0.5870 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+Fold 1 | Epoch: 005 | Loss: 0.5810 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+Fold 1 | Epoch: 006 | Loss: 0.5771 | Acc: 60.00% | F1: 0.3750 | Prec: 0.3000 | Rec: 0.5000
+Fold 1 | Epoch: 007 | Loss: 0.5740 | Acc: 56.80% | F1: 0.3622 | Prec: 0.2934 | Rec: 0.4733
+Fold 1 | Epoch: 008 | Loss: 0.5732 | Acc: 60.80% | F1: 0.4134 | Prec: 0.6366 | Rec: 0.5133
+   >>> Fold 1 新高分! F1: 0.4134 (Acc: 60.80%)
+Fold 1 | Epoch: 009 | Loss: 0.5700 | Acc: 65.60% | F1: 0.5230 | Prec: 0.7634 | Rec: 0.5733
+   >>> Fold 1 新高分! F1: 0.5230 (Acc: 65.60%)
+Fold 1 | Epoch: 010 | Loss: 0.5666 | Acc: 61.60% | F1: 0.4172 | Prec: 0.8049 | Rec: 0.5200
+Fold 1 | Epoch: 011 | Loss: 0.5652 | Acc: 61.60% | F1: 0.4172 | Prec: 0.8049 | Rec: 0.5200
+Fold 1 | Epoch: 012 | Loss: 0.5639 | Acc: 62.40% | F1: 0.4373 | Prec: 0.8074 | Rec: 0.5300
+Fold 1 | Epoch: 013 | Loss: 0.5622 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 1 | Epoch: 014 | Loss: 0.5618 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 1 | Epoch: 015 | Loss: 0.5602 | Acc: 63.20% | F1: 0.4837 | Prec: 0.6870 | Rec: 0.5467
+Fold 1 | Epoch: 016 | Loss: 0.5601 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 1 | Epoch: 017 | Loss: 0.5578 | Acc: 60.80% | F1: 0.4801 | Prec: 0.5773 | Rec: 0.5300
+Fold 1 | Epoch: 018 | Loss: 0.5571 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 1 | Epoch: 019 | Loss: 0.5560 | Acc: 64.80% | F1: 0.5777 | Prec: 0.6392 | Rec: 0.5900
+   >>> Fold 1 新高分! F1: 0.5777 (Acc: 64.80%)
+Fold 1 | Epoch: 020 | Loss: 0.5543 | Acc: 61.60% | F1: 0.5059 | Prec: 0.5932 | Rec: 0.5433
+Fold 1 | Epoch: 021 | Loss: 0.5550 | Acc: 62.40% | F1: 0.5013 | Prec: 0.6202 | Rec: 0.5467
+Fold 1 | Epoch: 022 | Loss: 0.5542 | Acc: 62.40% | F1: 0.4904 | Prec: 0.6296 | Rec: 0.5433
+Fold 1 | Epoch: 023 | Loss: 0.5533 | Acc: 64.00% | F1: 0.5008 | Prec: 0.7035 | Rec: 0.5567
+Fold 1 | Epoch: 024 | Loss: 0.5529 | Acc: 60.00% | F1: 0.4853 | Prec: 0.5573 | Rec: 0.5267
+Fold 1 | Epoch: 025 | Loss: 0.5525 | Acc: 61.60% | F1: 0.4852 | Prec: 0.6014 | Rec: 0.5367
+Fold 1 | Epoch: 026 | Loss: 0.5505 | Acc: 61.60% | F1: 0.4331 | Prec: 0.6808 | Rec: 0.5233
+Fold 1 | Epoch: 027 | Loss: 0.5518 | Acc: 64.80% | F1: 0.5900 | Prec: 0.6335 | Rec: 0.5967
+   >>> Fold 1 新高分! F1: 0.5900 (Acc: 64.80%)
+Fold 1 | Epoch: 028 | Loss: 0.5500 | Acc: 63.20% | F1: 0.5437 | Prec: 0.6190 | Rec: 0.5667
+Fold 1 | Epoch: 029 | Loss: 0.5495 | Acc: 63.20% | F1: 0.5513 | Prec: 0.6158 | Rec: 0.5700
+Fold 1 | Epoch: 030 | Loss: 0.5491 | Acc: 60.80% | F1: 0.4906 | Prec: 0.5758 | Rec: 0.5333
+Fold 1 | Epoch: 031 | Loss: 0.5501 | Acc: 60.80% | F1: 0.4687 | Prec: 0.5797 | Rec: 0.5267
+Fold 1 | Epoch: 032 | Loss: 0.5485 | Acc: 62.40% | F1: 0.5453 | Prec: 0.6012 | Rec: 0.5633
+Fold 1 | Epoch: 033 | Loss: 0.5476 | Acc: 64.80% | F1: 0.5841 | Prec: 0.6360 | Rec: 0.5933
+Fold 1 | Epoch: 034 | Loss: 0.5460 | Acc: 63.20% | F1: 0.4707 | Prec: 0.7276 | Rec: 0.5433
+Fold 1 | Epoch: 035 | Loss: 0.5466 | Acc: 62.40% | F1: 0.5377 | Prec: 0.6030 | Rec: 0.5600
+Fold 1 | Epoch: 036 | Loss: 0.5470 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 1 | Epoch: 037 | Loss: 0.5456 | Acc: 62.40% | F1: 0.5377 | Prec: 0.6030 | Rec: 0.5600
+Fold 1 | Epoch: 038 | Loss: 0.5460 | Acc: 62.40% | F1: 0.5590 | Prec: 0.5992 | Rec: 0.5700
+Fold 1 | Epoch: 039 | Loss: 0.5444 | Acc: 61.60% | F1: 0.4477 | Prec: 0.6401 | Rec: 0.5267
+Fold 1 | Epoch: 040 | Loss: 0.5458 | Acc: 58.40% | F1: 0.4841 | Prec: 0.5298 | Rec: 0.5167
+Fold 1 | Epoch: 041 | Loss: 0.5448 | Acc: 62.40% | F1: 0.5013 | Prec: 0.6202 | Rec: 0.5467
+Fold 1 | Epoch: 042 | Loss: 0.5434 | Acc: 64.80% | F1: 0.5556 | Prec: 0.6558 | Rec: 0.5800
+Fold 1 | Epoch: 043 | Loss: 0.5440 | Acc: 63.20% | F1: 0.5652 | Prec: 0.6117 | Rec: 0.5767
+Fold 1 | Epoch: 044 | Loss: 0.5433 | Acc: 64.80% | F1: 0.5556 | Prec: 0.6558 | Rec: 0.5800
+Fold 1 | Epoch: 045 | Loss: 0.5438 | Acc: 62.40% | F1: 0.5651 | Prec: 0.5988 | Rec: 0.5733
+Fold 1 | Epoch: 046 | Loss: 0.5423 | Acc: 62.40% | F1: 0.5114 | Prec: 0.6136 | Rec: 0.5500
+Fold 1 | Epoch: 047 | Loss: 0.5436 | Acc: 62.40% | F1: 0.5208 | Prec: 0.6089 | Rec: 0.5533
+Fold 1 | Epoch: 048 | Loss: 0.5417 | Acc: 61.60% | F1: 0.5588 | Prec: 0.5877 | Rec: 0.5667
+Fold 1 | Epoch: 049 | Loss: 0.5415 | Acc: 60.80% | F1: 0.5096 | Prec: 0.5745 | Rec: 0.5400
+Fold 1 | Epoch: 050 | Loss: 0.5413 | Acc: 62.40% | F1: 0.5811 | Prec: 0.5992 | Rec: 0.5833
+Fold 1 | Epoch: 051 | Loss: 0.5407 | Acc: 60.00% | F1: 0.4950 | Prec: 0.5584 | Rec: 0.5300
+Fold 1 | Epoch: 052 | Loss: 0.5417 | Acc: 64.00% | F1: 0.5496 | Prec: 0.6365 | Rec: 0.5733
+Fold 1 | Epoch: 053 | Loss: 0.5402 | Acc: 61.60% | F1: 0.5528 | Prec: 0.5874 | Rec: 0.5633
+Fold 1 | Epoch: 054 | Loss: 0.5414 | Acc: 60.80% | F1: 0.4801 | Prec: 0.5773 | Rec: 0.5300
+Fold 1 | Epoch: 055 | Loss: 0.5402 | Acc: 61.60% | F1: 0.5463 | Prec: 0.5874 | Rec: 0.5600
+Fold 1 | Epoch: 056 | Loss: 0.5393 | Acc: 62.40% | F1: 0.5524 | Prec: 0.6000 | Rec: 0.5667
+Fold 1 | Epoch: 057 | Loss: 0.5380 | Acc: 63.20% | F1: 0.5714 | Prec: 0.6105 | Rec: 0.5800
+Fold 1 | Epoch: 058 | Loss: 0.5379 | Acc: 63.20% | F1: 0.5714 | Prec: 0.6105 | Rec: 0.5800
+Fold 1 | Epoch: 059 | Loss: 0.5382 | Acc: 55.20% | F1: 0.5265 | Prec: 0.5275 | Rec: 0.5267
+Fold 1 | Epoch: 060 | Loss: 0.5379 | Acc: 61.60% | F1: 0.5393 | Prec: 0.5877 | Rec: 0.5567
+--- 第 1 折结束，最佳 F1: 0.5900 (Acc: 64.80%) ---
+
+========================================
+   正在进行第 2 / 5 折训练
+========================================
+Train Subjects (19): [ 1  3  4  5  7  8  9 11 12 13 15 16 17 18 19 20 21 23 24]
+Val Subjects   (5): [ 2  6 10 14 22]
+   自动计算出的 Loss 权重为: Pre=1.2284, Post=0.8432
+Fold 2 | Epoch: 001 | Loss: 0.6648 | Acc: 77.42% | F1: 0.7581 | Prec: 0.7712 | Rec: 0.7524
+   >>> Fold 2 新高分! F1: 0.7581 (Acc: 77.42%)
+Fold 2 | Epoch: 002 | Loss: 0.6355 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 003 | Loss: 0.6236 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 004 | Loss: 0.6173 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 005 | Loss: 0.6112 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 006 | Loss: 0.6078 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 007 | Loss: 0.6026 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 008 | Loss: 0.6011 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 009 | Loss: 0.5958 | Acc: 59.68% | F1: 0.3737 | Prec: 0.2984 | Rec: 0.5000
+Fold 2 | Epoch: 010 | Loss: 0.5937 | Acc: 71.77% | F1: 0.6351 | Prec: 0.8394 | Rec: 0.6500
+Fold 2 | Epoch: 011 | Loss: 0.5902 | Acc: 60.48% | F1: 0.3952 | Prec: 0.8008 | Rec: 0.5100
+Fold 2 | Epoch: 012 | Loss: 0.5871 | Acc: 72.58% | F1: 0.6616 | Prec: 0.7962 | Rec: 0.6665
+Fold 2 | Epoch: 013 | Loss: 0.5832 | Acc: 66.13% | F1: 0.5274 | Prec: 0.8190 | Rec: 0.5800
+Fold 2 | Epoch: 014 | Loss: 0.5805 | Acc: 66.94% | F1: 0.5441 | Prec: 0.8217 | Rec: 0.5900
+Fold 2 | Epoch: 015 | Loss: 0.5785 | Acc: 73.39% | F1: 0.6626 | Prec: 0.8458 | Rec: 0.6700
+Fold 2 | Epoch: 016 | Loss: 0.5760 | Acc: 75.00% | F1: 0.6888 | Prec: 0.8524 | Rec: 0.6900
+Fold 2 | Epoch: 017 | Loss: 0.5740 | Acc: 75.00% | F1: 0.7376 | Prec: 0.7407 | Rec: 0.7354
+Fold 2 | Epoch: 018 | Loss: 0.5730 | Acc: 74.19% | F1: 0.6815 | Prec: 0.8260 | Rec: 0.6832
+Fold 2 | Epoch: 019 | Loss: 0.5701 | Acc: 76.61% | F1: 0.7185 | Prec: 0.8396 | Rec: 0.7132
+Fold 2 | Epoch: 020 | Loss: 0.5707 | Acc: 75.81% | F1: 0.7064 | Prec: 0.8351 | Rec: 0.7032
+Fold 2 | Epoch: 021 | Loss: 0.5687 | Acc: 70.16% | F1: 0.6063 | Prec: 0.8333 | Rec: 0.6300
+Fold 2 | Epoch: 022 | Loss: 0.5672 | Acc: 73.39% | F1: 0.7244 | Prec: 0.7237 | Rec: 0.7251
+Fold 2 | Epoch: 023 | Loss: 0.5652 | Acc: 75.81% | F1: 0.7451 | Prec: 0.7497 | Rec: 0.7422
+Fold 2 | Epoch: 024 | Loss: 0.5631 | Acc: 77.42% | F1: 0.7602 | Prec: 0.7688 | Rec: 0.7557
+   >>> Fold 2 新高分! F1: 0.7602 (Acc: 77.42%)
+Fold 2 | Epoch: 025 | Loss: 0.5624 | Acc: 76.61% | F1: 0.7185 | Prec: 0.8396 | Rec: 0.7132
+Fold 2 | Epoch: 026 | Loss: 0.5625 | Acc: 77.42% | F1: 0.7382 | Prec: 0.8162 | Rec: 0.7297
+Fold 2 | Epoch: 027 | Loss: 0.5623 | Acc: 68.55% | F1: 0.6795 | Prec: 0.6788 | Rec: 0.6846
+Fold 2 | Epoch: 028 | Loss: 0.5604 | Acc: 70.16% | F1: 0.6983 | Prec: 0.7001 | Rec: 0.7078
+Fold 2 | Epoch: 029 | Loss: 0.5602 | Acc: 66.94% | F1: 0.6657 | Prec: 0.6678 | Rec: 0.6743
+Fold 2 | Epoch: 030 | Loss: 0.5582 | Acc: 75.00% | F1: 0.7411 | Prec: 0.7404 | Rec: 0.7419
+Fold 2 | Epoch: 031 | Loss: 0.5579 | Acc: 64.52% | F1: 0.6443 | Prec: 0.6560 | Rec: 0.6605
+Fold 2 | Epoch: 032 | Loss: 0.5569 | Acc: 65.32% | F1: 0.6521 | Prec: 0.6621 | Rec: 0.6673
+Fold 2 | Epoch: 033 | Loss: 0.5576 | Acc: 75.81% | F1: 0.7300 | Prec: 0.7693 | Rec: 0.7227
+Fold 2 | Epoch: 034 | Loss: 0.5578 | Acc: 75.81% | F1: 0.7330 | Prec: 0.7639 | Rec: 0.7259
+Fold 2 | Epoch: 035 | Loss: 0.5558 | Acc: 70.97% | F1: 0.7019 | Prec: 0.7005 | Rec: 0.7049
+Fold 2 | Epoch: 036 | Loss: 0.5559 | Acc: 73.39% | F1: 0.7244 | Prec: 0.7237 | Rec: 0.7251
+Fold 2 | Epoch: 037 | Loss: 0.5549 | Acc: 72.58% | F1: 0.7151 | Prec: 0.7151 | Rec: 0.7151
+Fold 2 | Epoch: 038 | Loss: 0.5543 | Acc: 71.77% | F1: 0.7136 | Prec: 0.7136 | Rec: 0.7214
+Fold 2 | Epoch: 039 | Loss: 0.5544 | Acc: 70.16% | F1: 0.6983 | Prec: 0.7001 | Rec: 0.7078
+Fold 2 | Epoch: 040 | Loss: 0.5515 | Acc: 76.61% | F1: 0.7505 | Prec: 0.7610 | Rec: 0.7457
+Fold 2 | Epoch: 041 | Loss: 0.5523 | Acc: 62.90% | F1: 0.6289 | Prec: 0.6485 | Rec: 0.6503
+Fold 2 | Epoch: 042 | Loss: 0.5525 | Acc: 75.00% | F1: 0.7394 | Prec: 0.7403 | Rec: 0.7386
+Fold 2 | Epoch: 043 | Loss: 0.5516 | Acc: 70.16% | F1: 0.6972 | Prec: 0.6974 | Rec: 0.7046
+Fold 2 | Epoch: 044 | Loss: 0.5525 | Acc: 67.74% | F1: 0.6767 | Prec: 0.6886 | Rec: 0.6941
+Fold 2 | Epoch: 045 | Loss: 0.5513 | Acc: 77.42% | F1: 0.7638 | Prec: 0.7659 | Rec: 0.7622
+   >>> Fold 2 新高分! F1: 0.7638 (Acc: 77.42%)
+Fold 2 | Epoch: 046 | Loss: 0.5508 | Acc: 74.19% | F1: 0.7350 | Prec: 0.7333 | Rec: 0.7384
+Fold 2 | Epoch: 047 | Loss: 0.5488 | Acc: 64.52% | F1: 0.6437 | Prec: 0.6520 | Rec: 0.6573
+Fold 2 | Epoch: 048 | Loss: 0.5499 | Acc: 70.97% | F1: 0.7048 | Prec: 0.7043 | Rec: 0.7114
+Fold 2 | Epoch: 049 | Loss: 0.5493 | Acc: 68.55% | F1: 0.6820 | Prec: 0.6840 | Rec: 0.6911
+Fold 2 | Epoch: 050 | Loss: 0.5498 | Acc: 68.55% | F1: 0.6808 | Prec: 0.6812 | Rec: 0.6878
+Fold 2 | Epoch: 051 | Loss: 0.5485 | Acc: 63.71% | F1: 0.6369 | Prec: 0.6544 | Rec: 0.6570
+Fold 2 | Epoch: 052 | Loss: 0.5482 | Acc: 75.81% | F1: 0.7430 | Prec: 0.7511 | Rec: 0.7389
+Fold 2 | Epoch: 053 | Loss: 0.5482 | Acc: 70.16% | F1: 0.7000 | Prec: 0.7068 | Rec: 0.7143
+Fold 2 | Epoch: 054 | Loss: 0.5486 | Acc: 66.13% | F1: 0.6599 | Prec: 0.6682 | Rec: 0.6741
+Fold 2 | Epoch: 055 | Loss: 0.5478 | Acc: 63.71% | F1: 0.6369 | Prec: 0.6544 | Rec: 0.6570
+Fold 2 | Epoch: 056 | Loss: 0.5471 | Acc: 69.35% | F1: 0.6907 | Prec: 0.6935 | Rec: 0.7011
+Fold 2 | Epoch: 057 | Loss: 0.5474 | Acc: 72.58% | F1: 0.7185 | Prec: 0.7169 | Rec: 0.7216
+Fold 2 | Epoch: 058 | Loss: 0.5475 | Acc: 62.10% | F1: 0.6209 | Prec: 0.6478 | Rec: 0.6468
+Fold 2 | Epoch: 059 | Loss: 0.5486 | Acc: 76.61% | F1: 0.7433 | Prec: 0.7712 | Rec: 0.7359
+Fold 2 | Epoch: 060 | Loss: 0.5470 | Acc: 79.03% | F1: 0.7791 | Prec: 0.7843 | Rec: 0.7757
+   >>> Fold 2 新高分! F1: 0.7791 (Acc: 79.03%)
+--- 第 2 折结束，最佳 F1: 0.7791 (Acc: 79.03%) ---
+
+========================================
+   正在进行第 3 / 5 折训练
+========================================
+Train Subjects (19): [ 1  2  6  7  8  9 10 11 12 14 15 17 18 19 20 21 22 23 24]
+Val Subjects   (5): [ 3  4  5 13 16]
+   自动计算出的 Loss 权重为: Pre=1.2343, Post=0.8405
+Fold 3 | Epoch: 001 | Loss: 0.6524 | Acc: 64.00% | F1: 0.5008 | Prec: 0.7035 | Rec: 0.5567
+   >>> Fold 3 新高分! F1: 0.5008 (Acc: 64.00%)
+Fold 3 | Epoch: 002 | Loss: 0.6233 | Acc: 62.40% | F1: 0.4373 | Prec: 0.8074 | Rec: 0.5300
+Fold 3 | Epoch: 003 | Loss: 0.6106 | Acc: 63.20% | F1: 0.4567 | Prec: 0.8099 | Rec: 0.5400
+Fold 3 | Epoch: 004 | Loss: 0.6010 | Acc: 61.60% | F1: 0.4331 | Prec: 0.6808 | Rec: 0.5233
+Fold 3 | Epoch: 005 | Loss: 0.5947 | Acc: 63.20% | F1: 0.4707 | Prec: 0.7276 | Rec: 0.5433
+Fold 3 | Epoch: 006 | Loss: 0.5889 | Acc: 60.80% | F1: 0.3965 | Prec: 0.8024 | Rec: 0.5100
+Fold 3 | Epoch: 007 | Loss: 0.5841 | Acc: 65.60% | F1: 0.5338 | Prec: 0.7293 | Rec: 0.5767
+   >>> Fold 3 新高分! F1: 0.5338 (Acc: 65.60%)
+Fold 3 | Epoch: 008 | Loss: 0.5803 | Acc: 63.20% | F1: 0.4707 | Prec: 0.7276 | Rec: 0.5433
+Fold 3 | Epoch: 009 | Loss: 0.5750 | Acc: 62.40% | F1: 0.4787 | Prec: 0.6437 | Rec: 0.5400
+Fold 3 | Epoch: 010 | Loss: 0.5715 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 011 | Loss: 0.5685 | Acc: 64.00% | F1: 0.4755 | Prec: 0.8125 | Rec: 0.5500
+Fold 3 | Epoch: 012 | Loss: 0.5642 | Acc: 62.40% | F1: 0.4787 | Prec: 0.6437 | Rec: 0.5400
+Fold 3 | Epoch: 013 | Loss: 0.5632 | Acc: 62.40% | F1: 0.4787 | Prec: 0.6437 | Rec: 0.5400
+Fold 3 | Epoch: 014 | Loss: 0.5614 | Acc: 62.40% | F1: 0.4787 | Prec: 0.6437 | Rec: 0.5400
+Fold 3 | Epoch: 015 | Loss: 0.5593 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 3 | Epoch: 016 | Loss: 0.5581 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 017 | Loss: 0.5571 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 018 | Loss: 0.5549 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 3 | Epoch: 019 | Loss: 0.5523 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 020 | Loss: 0.5513 | Acc: 60.80% | F1: 0.4687 | Prec: 0.5797 | Rec: 0.5267
+Fold 3 | Epoch: 021 | Loss: 0.5507 | Acc: 62.40% | F1: 0.4787 | Prec: 0.6437 | Rec: 0.5400
+Fold 3 | Epoch: 022 | Loss: 0.5488 | Acc: 63.20% | F1: 0.4707 | Prec: 0.7276 | Rec: 0.5433
+Fold 3 | Epoch: 023 | Loss: 0.5493 | Acc: 64.80% | F1: 0.5175 | Prec: 0.7174 | Rec: 0.5667
+Fold 3 | Epoch: 024 | Loss: 0.5474 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 025 | Loss: 0.5473 | Acc: 63.20% | F1: 0.4707 | Prec: 0.7276 | Rec: 0.5433
+Fold 3 | Epoch: 026 | Loss: 0.5466 | Acc: 66.40% | F1: 0.5395 | Prec: 0.7717 | Rec: 0.5833
+   >>> Fold 3 新高分! F1: 0.5395 (Acc: 66.40%)
+Fold 3 | Epoch: 027 | Loss: 0.5439 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 3 | Epoch: 028 | Loss: 0.5447 | Acc: 68.80% | F1: 0.6097 | Prec: 0.7296 | Rec: 0.6233
+   >>> Fold 3 新高分! F1: 0.6097 (Acc: 68.80%)
+Fold 3 | Epoch: 029 | Loss: 0.5451 | Acc: 63.20% | F1: 0.5067 | Prec: 0.6475 | Rec: 0.5533
+Fold 3 | Epoch: 030 | Loss: 0.5447 | Acc: 65.60% | F1: 0.5438 | Prec: 0.7060 | Rec: 0.5800
+Fold 3 | Epoch: 031 | Loss: 0.5425 | Acc: 72.80% | F1: 0.6627 | Prec: 0.7976 | Rec: 0.6667
+   >>> Fold 3 新高分! F1: 0.6627 (Acc: 72.80%)
+Fold 3 | Epoch: 032 | Loss: 0.5421 | Acc: 71.20% | F1: 0.6733 | Prec: 0.7142 | Rec: 0.6700
+   >>> Fold 3 新高分! F1: 0.6733 (Acc: 71.20%)
+Fold 3 | Epoch: 033 | Loss: 0.5416 | Acc: 61.60% | F1: 0.4331 | Prec: 0.6808 | Rec: 0.5233
+Fold 3 | Epoch: 034 | Loss: 0.5417 | Acc: 64.80% | F1: 0.5061 | Prec: 0.7537 | Rec: 0.5633
+Fold 3 | Epoch: 035 | Loss: 0.5387 | Acc: 67.20% | F1: 0.5650 | Prec: 0.7490 | Rec: 0.5967
+Fold 3 | Epoch: 036 | Loss: 0.5415 | Acc: 62.40% | F1: 0.4522 | Prec: 0.7083 | Rec: 0.5333
+Fold 3 | Epoch: 037 | Loss: 0.5399 | Acc: 61.60% | F1: 0.4172 | Prec: 0.8049 | Rec: 0.5200
+Fold 3 | Epoch: 038 | Loss: 0.5389 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 039 | Loss: 0.5394 | Acc: 64.00% | F1: 0.5121 | Prec: 0.6794 | Rec: 0.5600
+Fold 3 | Epoch: 040 | Loss: 0.5400 | Acc: 71.20% | F1: 0.6646 | Prec: 0.7255 | Rec: 0.6633
+Fold 3 | Epoch: 041 | Loss: 0.5393 | Acc: 66.40% | F1: 0.6235 | Prec: 0.6495 | Rec: 0.6233
+Fold 3 | Epoch: 042 | Loss: 0.5389 | Acc: 67.20% | F1: 0.5555 | Prec: 0.7791 | Rec: 0.5933
+Fold 3 | Epoch: 043 | Loss: 0.5375 | Acc: 62.40% | F1: 0.4904 | Prec: 0.6296 | Rec: 0.5433
+Fold 3 | Epoch: 044 | Loss: 0.5387 | Acc: 63.20% | F1: 0.5067 | Prec: 0.6475 | Rec: 0.5533
+Fold 3 | Epoch: 045 | Loss: 0.5367 | Acc: 61.60% | F1: 0.4331 | Prec: 0.6808 | Rec: 0.5233
+Fold 3 | Epoch: 046 | Loss: 0.5381 | Acc: 61.60% | F1: 0.4331 | Prec: 0.6808 | Rec: 0.5233
+Fold 3 | Epoch: 047 | Loss: 0.5375 | Acc: 64.80% | F1: 0.5175 | Prec: 0.7174 | Rec: 0.5667
+Fold 3 | Epoch: 048 | Loss: 0.5375 | Acc: 63.20% | F1: 0.5170 | Prec: 0.6367 | Rec: 0.5567
+Fold 3 | Epoch: 049 | Loss: 0.5359 | Acc: 65.60% | F1: 0.5230 | Prec: 0.7634 | Rec: 0.5733
+Fold 3 | Epoch: 050 | Loss: 0.5365 | Acc: 62.40% | F1: 0.4660 | Prec: 0.6665 | Rec: 0.5367
+Fold 3 | Epoch: 051 | Loss: 0.5354 | Acc: 64.00% | F1: 0.5121 | Prec: 0.6794 | Rec: 0.5600
+Fold 3 | Epoch: 052 | Loss: 0.5343 | Acc: 69.60% | F1: 0.6162 | Prec: 0.7531 | Rec: 0.6300
+Fold 3 | Epoch: 053 | Loss: 0.5362 | Acc: 71.20% | F1: 0.6429 | Prec: 0.7679 | Rec: 0.6500
+Fold 3 | Epoch: 054 | Loss: 0.5348 | Acc: 65.60% | F1: 0.5230 | Prec: 0.7634 | Rec: 0.5733
+Fold 3 | Epoch: 055 | Loss: 0.5354 | Acc: 70.40% | F1: 0.6621 | Prec: 0.7059 | Rec: 0.6600
+Fold 3 | Epoch: 056 | Loss: 0.5343 | Acc: 69.60% | F1: 0.6089 | Prec: 0.7724 | Rec: 0.6267
+Fold 3 | Epoch: 057 | Loss: 0.5344 | Acc: 68.00% | F1: 0.5710 | Prec: 0.7858 | Rec: 0.6033
+Fold 3 | Epoch: 058 | Loss: 0.5329 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+Fold 3 | Epoch: 059 | Loss: 0.5336 | Acc: 67.20% | F1: 0.5896 | Prec: 0.6986 | Rec: 0.6067
+Fold 3 | Epoch: 060 | Loss: 0.5338 | Acc: 64.00% | F1: 0.4887 | Prec: 0.7421 | Rec: 0.5533
+--- 第 3 折结束，最佳 F1: 0.6733 (Acc: 71.20%) ---
+
+========================================
+   正在进行第 4 / 5 折训练
+========================================
+Train Subjects (19): [ 1  2  3  4  5  6  7  9 10 11 12 13 14 15 16 17 19 20 22]
+Val Subjects   (5): [ 8 18 21 23 24]
+   自动计算出的 Loss 权重为: Pre=1.2502, Post=0.8332
+Fold 4 | Epoch: 001 | Loss: 0.6502 | Acc: 68.33% | F1: 0.6288 | Prec: 0.6866 | Rec: 0.6319
+   >>> Fold 4 新高分! F1: 0.6288 (Acc: 68.33%)
+Fold 4 | Epoch: 002 | Loss: 0.6178 | Acc: 70.00% | F1: 0.6483 | Prec: 0.7111 | Rec: 0.6493
+   >>> Fold 4 新高分! F1: 0.6483 (Acc: 70.00%)
+Fold 4 | Epoch: 003 | Loss: 0.6020 | Acc: 70.00% | F1: 0.6000 | Prec: 0.8333 | Rec: 0.6250
+Fold 4 | Epoch: 004 | Loss: 0.5921 | Acc: 69.17% | F1: 0.6358 | Prec: 0.7021 | Rec: 0.6389
+Fold 4 | Epoch: 005 | Loss: 0.5855 | Acc: 70.00% | F1: 0.6483 | Prec: 0.7111 | Rec: 0.6493
+Fold 4 | Epoch: 006 | Loss: 0.5794 | Acc: 70.83% | F1: 0.6698 | Prec: 0.7088 | Rec: 0.6667
+   >>> Fold 4 新高分! F1: 0.6698 (Acc: 70.83%)
+Fold 4 | Epoch: 007 | Loss: 0.5761 | Acc: 72.50% | F1: 0.7103 | Prec: 0.7133 | Rec: 0.7083
+   >>> Fold 4 新高分! F1: 0.7103 (Acc: 72.50%)
+Fold 4 | Epoch: 008 | Loss: 0.5714 | Acc: 70.00% | F1: 0.6800 | Prec: 0.6868 | Rec: 0.6771
+Fold 4 | Epoch: 009 | Loss: 0.5694 | Acc: 73.33% | F1: 0.7101 | Prec: 0.7272 | Rec: 0.7049
+Fold 4 | Epoch: 010 | Loss: 0.5678 | Acc: 71.67% | F1: 0.6886 | Prec: 0.7103 | Rec: 0.6840
+Fold 4 | Epoch: 011 | Loss: 0.5629 | Acc: 72.50% | F1: 0.7103 | Prec: 0.7133 | Rec: 0.7083
+Fold 4 | Epoch: 012 | Loss: 0.5609 | Acc: 70.00% | F1: 0.6306 | Prec: 0.7400 | Rec: 0.6389
+Fold 4 | Epoch: 013 | Loss: 0.5586 | Acc: 70.83% | F1: 0.6902 | Prec: 0.6957 | Rec: 0.6875
+Fold 4 | Epoch: 014 | Loss: 0.5569 | Acc: 73.33% | F1: 0.6656 | Prec: 0.8203 | Rec: 0.6701
+Fold 4 | Epoch: 015 | Loss: 0.5555 | Acc: 70.83% | F1: 0.6654 | Prec: 0.7137 | Rec: 0.6632
+Fold 4 | Epoch: 016 | Loss: 0.5529 | Acc: 72.50% | F1: 0.7125 | Prec: 0.7133 | Rec: 0.7118
+   >>> Fold 4 新高分! F1: 0.7125 (Acc: 72.50%)
+Fold 4 | Epoch: 017 | Loss: 0.5529 | Acc: 72.50% | F1: 0.6800 | Prec: 0.7437 | Rec: 0.6771
+Fold 4 | Epoch: 018 | Loss: 0.5522 | Acc: 73.33% | F1: 0.6874 | Prec: 0.7602 | Rec: 0.6840
+Fold 4 | Epoch: 019 | Loss: 0.5500 | Acc: 73.33% | F1: 0.7101 | Prec: 0.7272 | Rec: 0.7049
+Fold 4 | Epoch: 020 | Loss: 0.5503 | Acc: 71.67% | F1: 0.6627 | Prec: 0.7448 | Rec: 0.6632
+Fold 4 | Epoch: 021 | Loss: 0.5496 | Acc: 73.33% | F1: 0.6919 | Prec: 0.7516 | Rec: 0.6875
+Fold 4 | Epoch: 022 | Loss: 0.5464 | Acc: 72.50% | F1: 0.7079 | Prec: 0.7138 | Rec: 0.7049
+Fold 4 | Epoch: 023 | Loss: 0.5481 | Acc: 75.83% | F1: 0.7386 | Prec: 0.7545 | Rec: 0.7326
+   >>> Fold 4 新高分! F1: 0.7386 (Acc: 75.83%)
+Fold 4 | Epoch: 024 | Loss: 0.5458 | Acc: 70.83% | F1: 0.6606 | Prec: 0.7198 | Rec: 0.6597
+Fold 4 | Epoch: 025 | Loss: 0.5459 | Acc: 67.50% | F1: 0.6366 | Prec: 0.6630 | Rec: 0.6354
+Fold 4 | Epoch: 026 | Loss: 0.5435 | Acc: 67.50% | F1: 0.6698 | Prec: 0.6704 | Rec: 0.6771
+Fold 4 | Epoch: 027 | Loss: 0.5445 | Acc: 70.83% | F1: 0.6991 | Prec: 0.6978 | Rec: 0.7014
+Fold 4 | Epoch: 028 | Loss: 0.5449 | Acc: 71.67% | F1: 0.6812 | Prec: 0.7173 | Rec: 0.6771
+Fold 4 | Epoch: 029 | Loss: 0.5431 | Acc: 70.83% | F1: 0.6902 | Prec: 0.6957 | Rec: 0.6875
+Fold 4 | Epoch: 030 | Loss: 0.5428 | Acc: 70.00% | F1: 0.6306 | Prec: 0.7400 | Rec: 0.6389
+Fold 4 | Epoch: 031 | Loss: 0.5428 | Acc: 70.00% | F1: 0.6852 | Prec: 0.6868 | Rec: 0.6840
+Fold 4 | Epoch: 032 | Loss: 0.5406 | Acc: 74.17% | F1: 0.7232 | Prec: 0.7334 | Rec: 0.7188
+Fold 4 | Epoch: 033 | Loss: 0.5399 | Acc: 70.83% | F1: 0.6308 | Prec: 0.7810 | Rec: 0.6424
+Fold 4 | Epoch: 034 | Loss: 0.5400 | Acc: 70.00% | F1: 0.6306 | Prec: 0.7400 | Rec: 0.6389
+Fold 4 | Epoch: 035 | Loss: 0.5399 | Acc: 61.67% | F1: 0.6128 | Prec: 0.6167 | Rec: 0.6215
+Fold 4 | Epoch: 036 | Loss: 0.5402 | Acc: 64.17% | F1: 0.6360 | Prec: 0.6370 | Rec: 0.6424
+Fold 4 | Epoch: 037 | Loss: 0.5376 | Acc: 71.67% | F1: 0.6771 | Prec: 0.7222 | Rec: 0.6736
+Fold 4 | Epoch: 038 | Loss: 0.5398 | Acc: 65.83% | F1: 0.6453 | Prec: 0.6449 | Rec: 0.6458
+Fold 4 | Epoch: 039 | Loss: 0.5378 | Acc: 65.00% | F1: 0.6437 | Prec: 0.6440 | Rec: 0.6493
+Fold 4 | Epoch: 040 | Loss: 0.5378 | Acc: 75.00% | F1: 0.7151 | Prec: 0.7667 | Rec: 0.7083
+Fold 4 | Epoch: 041 | Loss: 0.5382 | Acc: 70.83% | F1: 0.6739 | Prec: 0.7048 | Rec: 0.6701
+Fold 4 | Epoch: 042 | Loss: 0.5356 | Acc: 70.83% | F1: 0.6951 | Prec: 0.6959 | Rec: 0.6944
+Fold 4 | Epoch: 043 | Loss: 0.5359 | Acc: 68.33% | F1: 0.6701 | Prec: 0.6701 | Rec: 0.6701
+Fold 4 | Epoch: 044 | Loss: 0.5365 | Acc: 74.17% | F1: 0.7205 | Prec: 0.7355 | Rec: 0.7153
+Fold 4 | Epoch: 045 | Loss: 0.5363 | Acc: 65.00% | F1: 0.6419 | Prec: 0.6414 | Rec: 0.6458
+Fold 4 | Epoch: 046 | Loss: 0.5360 | Acc: 70.00% | F1: 0.6875 | Prec: 0.6875 | Rec: 0.6875
+Fold 4 | Epoch: 047 | Loss: 0.5361 | Acc: 71.67% | F1: 0.7004 | Prec: 0.7045 | Rec: 0.6979
+Fold 4 | Epoch: 048 | Loss: 0.5362 | Acc: 67.50% | F1: 0.6647 | Prec: 0.6637 | Rec: 0.6667
+Fold 4 | Epoch: 049 | Loss: 0.5353 | Acc: 69.17% | F1: 0.6777 | Prec: 0.6784 | Rec: 0.6771
+Fold 4 | Epoch: 050 | Loss: 0.5355 | Acc: 71.67% | F1: 0.6571 | Prec: 0.7560 | Rec: 0.6597
+Fold 4 | Epoch: 051 | Loss: 0.5354 | Acc: 69.17% | F1: 0.6777 | Prec: 0.6784 | Rec: 0.6771
+Fold 4 | Epoch: 052 | Loss: 0.5342 | Acc: 68.33% | F1: 0.6622 | Prec: 0.6685 | Rec: 0.6597
+Fold 4 | Epoch: 053 | Loss: 0.5345 | Acc: 60.00% | F1: 0.6000 | Prec: 0.6250 | Rec: 0.6250
+Fold 4 | Epoch: 054 | Loss: 0.5350 | Acc: 69.17% | F1: 0.6630 | Prec: 0.6797 | Rec: 0.6597
+Fold 4 | Epoch: 055 | Loss: 0.5331 | Acc: 73.33% | F1: 0.7000 | Prec: 0.7386 | Rec: 0.6944
+Fold 4 | Epoch: 056 | Loss: 0.5327 | Acc: 71.67% | F1: 0.6978 | Prec: 0.7051 | Rec: 0.6944
+Fold 4 | Epoch: 057 | Loss: 0.5332 | Acc: 73.33% | F1: 0.7101 | Prec: 0.7272 | Rec: 0.7049
+Fold 4 | Epoch: 058 | Loss: 0.5334 | Acc: 71.67% | F1: 0.6851 | Prec: 0.7134 | Rec: 0.6806
+Fold 4 | Epoch: 059 | Loss: 0.5329 | Acc: 70.83% | F1: 0.6376 | Prec: 0.7626 | Rec: 0.6458
+Fold 4 | Epoch: 060 | Loss: 0.5323 | Acc: 69.17% | F1: 0.6777 | Prec: 0.6784 | Rec: 0.6771
+--- 第 4 折结束，最佳 F1: 0.7386 (Acc: 75.83%) ---
+
+========================================
+   正在进行第 5 / 5 折训练
+========================================
+Train Subjects (20): [ 1  2  3  4  5  6  8  9 10 12 13 14 16 17 18 19 21 22 23 24]
+Val Subjects   (4): [ 7 11 15 20]
+   自动计算出的 Loss 权重为: Pre=1.2393, Post=0.8381
+Fold 5 | Epoch: 001 | Loss: 0.6538 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+   >>> Fold 5 新高分! F1: 0.3800 (Acc: 61.29%)
+Fold 5 | Epoch: 002 | Loss: 0.6237 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 003 | Loss: 0.6124 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 004 | Loss: 0.6044 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 005 | Loss: 0.5997 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 006 | Loss: 0.5932 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 007 | Loss: 0.5908 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 008 | Loss: 0.5869 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 009 | Loss: 0.5837 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 010 | Loss: 0.5810 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 011 | Loss: 0.5787 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 012 | Loss: 0.5758 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 013 | Loss: 0.5730 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 014 | Loss: 0.5705 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 015 | Loss: 0.5693 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 016 | Loss: 0.5657 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 017 | Loss: 0.5653 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 018 | Loss: 0.5637 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 019 | Loss: 0.5618 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 020 | Loss: 0.5621 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 021 | Loss: 0.5624 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 022 | Loss: 0.5590 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 023 | Loss: 0.5588 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 024 | Loss: 0.5585 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 025 | Loss: 0.5562 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 026 | Loss: 0.5555 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 027 | Loss: 0.5550 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+   >>> Fold 5 新高分! F1: 0.4096 (Acc: 62.37%)
+Fold 5 | Epoch: 028 | Loss: 0.5538 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 029 | Loss: 0.5529 | Acc: 63.44% | F1: 0.4378 | Prec: 0.8132 | Rec: 0.5278
+   >>> Fold 5 新高分! F1: 0.4378 (Acc: 63.44%)
+Fold 5 | Epoch: 030 | Loss: 0.5530 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 031 | Loss: 0.5524 | Acc: 64.52% | F1: 0.4647 | Prec: 0.8167 | Rec: 0.5417
+   >>> Fold 5 新高分! F1: 0.4647 (Acc: 64.52%)
+Fold 5 | Epoch: 032 | Loss: 0.5511 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 033 | Loss: 0.5510 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 034 | Loss: 0.5505 | Acc: 65.59% | F1: 0.4904 | Prec: 0.8202 | Rec: 0.5556
+   >>> Fold 5 新高分! F1: 0.4904 (Acc: 65.59%)
+Fold 5 | Epoch: 035 | Loss: 0.5503 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 036 | Loss: 0.5503 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 037 | Loss: 0.5502 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 038 | Loss: 0.5487 | Acc: 64.52% | F1: 0.4647 | Prec: 0.8167 | Rec: 0.5417
+Fold 5 | Epoch: 039 | Loss: 0.5488 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 040 | Loss: 0.5476 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 041 | Loss: 0.5499 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 042 | Loss: 0.5493 | Acc: 64.52% | F1: 0.4647 | Prec: 0.8167 | Rec: 0.5417
+Fold 5 | Epoch: 043 | Loss: 0.5472 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 044 | Loss: 0.5466 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 045 | Loss: 0.5475 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 046 | Loss: 0.5456 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 047 | Loss: 0.5460 | Acc: 64.52% | F1: 0.5302 | Prec: 0.6414 | Rec: 0.5621
+   >>> Fold 5 新高分! F1: 0.5302 (Acc: 64.52%)
+Fold 5 | Epoch: 048 | Loss: 0.5456 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 049 | Loss: 0.5449 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 050 | Loss: 0.5446 | Acc: 63.44% | F1: 0.4378 | Prec: 0.8132 | Rec: 0.5278
+Fold 5 | Epoch: 051 | Loss: 0.5454 | Acc: 69.89% | F1: 0.5832 | Prec: 0.8353 | Rec: 0.6111
+   >>> Fold 5 新高分! F1: 0.5832 (Acc: 69.89%)
+Fold 5 | Epoch: 052 | Loss: 0.5443 | Acc: 65.59% | F1: 0.4904 | Prec: 0.8202 | Rec: 0.5556
+Fold 5 | Epoch: 053 | Loss: 0.5452 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 054 | Loss: 0.5428 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 055 | Loss: 0.5437 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 056 | Loss: 0.5425 | Acc: 63.44% | F1: 0.4378 | Prec: 0.8132 | Rec: 0.5278
+Fold 5 | Epoch: 057 | Loss: 0.5425 | Acc: 62.37% | F1: 0.4096 | Prec: 0.8098 | Rec: 0.5139
+Fold 5 | Epoch: 058 | Loss: 0.5424 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 059 | Loss: 0.5414 | Acc: 61.29% | F1: 0.3800 | Prec: 0.3065 | Rec: 0.5000
+Fold 5 | Epoch: 060 | Loss: 0.5416 | Acc: 64.52% | F1: 0.4647 | Prec: 0.8167 | Rec: 0.5417
+--- 第 5 折结束，最佳 F1: 0.5832 (Acc: 69.89%) ---
+
+############################################################
+【K-Fold 交叉验证最终报告】
+############################################################
+Fold 1: F1: 0.5900 | Acc: 64.80% | Prec: 0.6335 | Rec: 0.5967
+Fold 2: F1: 0.7791 | Acc: 79.03% | Prec: 0.7843 | Rec: 0.7757
+Fold 3: F1: 0.6733 | Acc: 71.20% | Prec: 0.7142 | Rec: 0.6700
+Fold 4: F1: 0.7386 | Acc: 75.83% | Prec: 0.7545 | Rec: 0.7326
+Fold 5: F1: 0.5832 | Acc: 69.89% | Prec: 0.8353 | Rec: 0.6111
+------------------------------------------------------------
+平均 F1-Score: 0.6728 ± 0.0781
+平均 Accuracy: 72.15% ± 4.92%
+平均 Precision:0.7444 ± 0.0681
+平均 Recall:   0.6772 ± 0.0688
+############################################################

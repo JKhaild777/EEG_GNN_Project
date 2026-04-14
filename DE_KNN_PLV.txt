@@ -1,0 +1,369 @@
+
+>>>开始5折交叉验证...
+检测到 24 位受试者: [ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24]
+
+========================================
+   正在进行第 1 / 5 折训练
+========================================
+Train Subjects (19): [ 2  3  4  5  6  7  8 10 11 13 14 15 16 18 20 21 22 23 24]
+Val Subjects   (5): [ 1  9 12 17 19]
+Fold 1 | Epoch: 001 | Loss: 0.6506 | Val Subject Acc: 0.5680
+   >>> Fold 1 新高分: 56.80%
+Fold 1 | Epoch: 002 | Loss: 0.6478 | Val Subject Acc: 0.6080
+   >>> Fold 1 新高分: 60.80%
+Fold 1 | Epoch: 003 | Loss: 0.6480 | Val Subject Acc: 0.6160
+   >>> Fold 1 新高分: 61.60%
+Fold 1 | Epoch: 004 | Loss: 0.6481 | Val Subject Acc: 0.6480
+   >>> Fold 1 新高分: 64.80%
+Fold 1 | Epoch: 005 | Loss: 0.6474 | Val Subject Acc: 0.6320
+Fold 1 | Epoch: 006 | Loss: 0.6478 | Val Subject Acc: 0.6400
+Fold 1 | Epoch: 007 | Loss: 0.6481 | Val Subject Acc: 0.6480
+Fold 1 | Epoch: 008 | Loss: 0.6475 | Val Subject Acc: 0.6400
+Fold 1 | Epoch: 009 | Loss: 0.6477 | Val Subject Acc: 0.6400
+Fold 1 | Epoch: 010 | Loss: 0.6469 | Val Subject Acc: 0.5920
+Fold 1 | Epoch: 011 | Loss: 0.6468 | Val Subject Acc: 0.5840
+Fold 1 | Epoch: 012 | Loss: 0.6477 | Val Subject Acc: 0.6320
+Fold 1 | Epoch: 013 | Loss: 0.6478 | Val Subject Acc: 0.6240
+Fold 1 | Epoch: 014 | Loss: 0.6476 | Val Subject Acc: 0.5360
+Fold 1 | Epoch: 015 | Loss: 0.6479 | Val Subject Acc: 0.5680
+Fold 1 | Epoch: 016 | Loss: 0.6483 | Val Subject Acc: 0.5280
+Fold 1 | Epoch: 017 | Loss: 0.6479 | Val Subject Acc: 0.5920
+Fold 1 | Epoch: 018 | Loss: 0.6481 | Val Subject Acc: 0.6080
+Fold 1 | Epoch: 019 | Loss: 0.6484 | Val Subject Acc: 0.5440
+Fold 1 | Epoch: 020 | Loss: 0.6477 | Val Subject Acc: 0.5600
+Fold 1 | Epoch: 021 | Loss: 0.6480 | Val Subject Acc: 0.6080
+Fold 1 | Epoch: 022 | Loss: 0.6487 | Val Subject Acc: 0.5040
+Fold 1 | Epoch: 023 | Loss: 0.6483 | Val Subject Acc: 0.6240
+Fold 1 | Epoch: 024 | Loss: 0.6479 | Val Subject Acc: 0.5040
+Fold 1 | Epoch: 025 | Loss: 0.6479 | Val Subject Acc: 0.4480
+Fold 1 | Epoch: 026 | Loss: 0.6483 | Val Subject Acc: 0.5680
+Fold 1 | Epoch: 027 | Loss: 0.6480 | Val Subject Acc: 0.5600
+Fold 1 | Epoch: 028 | Loss: 0.6479 | Val Subject Acc: 0.4960
+Fold 1 | Epoch: 029 | Loss: 0.6477 | Val Subject Acc: 0.5040
+Fold 1 | Epoch: 030 | Loss: 0.6477 | Val Subject Acc: 0.4800
+Fold 1 | Epoch: 031 | Loss: 0.6478 | Val Subject Acc: 0.5360
+Fold 1 | Epoch: 032 | Loss: 0.6471 | Val Subject Acc: 0.4560
+Fold 1 | Epoch: 033 | Loss: 0.6471 | Val Subject Acc: 0.4880
+Fold 1 | Epoch: 034 | Loss: 0.6475 | Val Subject Acc: 0.5360
+Fold 1 | Epoch: 035 | Loss: 0.6475 | Val Subject Acc: 0.5280
+Fold 1 | Epoch: 036 | Loss: 0.6474 | Val Subject Acc: 0.5120
+Fold 1 | Epoch: 037 | Loss: 0.6473 | Val Subject Acc: 0.4480
+Fold 1 | Epoch: 038 | Loss: 0.6471 | Val Subject Acc: 0.6080
+Fold 1 | Epoch: 039 | Loss: 0.6471 | Val Subject Acc: 0.4800
+Fold 1 | Epoch: 040 | Loss: 0.6469 | Val Subject Acc: 0.6160
+Fold 1 | Epoch: 041 | Loss: 0.6473 | Val Subject Acc: 0.4880
+Fold 1 | Epoch: 042 | Loss: 0.6469 | Val Subject Acc: 0.5200
+Fold 1 | Epoch: 043 | Loss: 0.6476 | Val Subject Acc: 0.6000
+Fold 1 | Epoch: 044 | Loss: 0.6475 | Val Subject Acc: 0.4560
+Fold 1 | Epoch: 045 | Loss: 0.6478 | Val Subject Acc: 0.4880
+Fold 1 | Epoch: 046 | Loss: 0.6472 | Val Subject Acc: 0.5120
+Fold 1 | Epoch: 047 | Loss: 0.6474 | Val Subject Acc: 0.6480
+Fold 1 | Epoch: 048 | Loss: 0.6478 | Val Subject Acc: 0.5200
+Fold 1 | Epoch: 049 | Loss: 0.6476 | Val Subject Acc: 0.4560
+Fold 1 | Epoch: 050 | Loss: 0.6471 | Val Subject Acc: 0.4640
+Fold 1 | Epoch: 051 | Loss: 0.6473 | Val Subject Acc: 0.4800
+Fold 1 | Epoch: 052 | Loss: 0.6472 | Val Subject Acc: 0.5280
+Fold 1 | Epoch: 053 | Loss: 0.6472 | Val Subject Acc: 0.5200
+Fold 1 | Epoch: 054 | Loss: 0.6465 | Val Subject Acc: 0.4960
+Fold 1 | Epoch: 055 | Loss: 0.6467 | Val Subject Acc: 0.5200
+Fold 1 | Epoch: 056 | Loss: 0.6468 | Val Subject Acc: 0.5520
+Fold 1 | Epoch: 057 | Loss: 0.6474 | Val Subject Acc: 0.4640
+Fold 1 | Epoch: 058 | Loss: 0.6475 | Val Subject Acc: 0.6000
+Fold 1 | Epoch: 059 | Loss: 0.6469 | Val Subject Acc: 0.4960
+Fold 1 | Epoch: 060 | Loss: 0.6472 | Val Subject Acc: 0.5120
+--- 第 1 折结束，最佳 Acc: 64.80% ---
+
+========================================
+   正在进行第 2 / 5 折训练
+========================================
+Train Subjects (19): [ 1  3  4  5  7  8  9 11 12 13 15 16 17 18 19 20 21 23 24]
+Val Subjects   (5): [ 2  6 10 14 22]
+Fold 2 | Epoch: 001 | Loss: 0.6622 | Val Subject Acc: 0.7581
+   >>> Fold 2 新高分: 75.81%
+Fold 2 | Epoch: 002 | Loss: 0.6621 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 003 | Loss: 0.6641 | Val Subject Acc: 0.6774
+Fold 2 | Epoch: 004 | Loss: 0.6652 | Val Subject Acc: 0.6129
+Fold 2 | Epoch: 005 | Loss: 0.6664 | Val Subject Acc: 0.6452
+Fold 2 | Epoch: 006 | Loss: 0.6664 | Val Subject Acc: 0.6694
+Fold 2 | Epoch: 007 | Loss: 0.6659 | Val Subject Acc: 0.7339
+Fold 2 | Epoch: 008 | Loss: 0.6660 | Val Subject Acc: 0.5968
+Fold 2 | Epoch: 009 | Loss: 0.6654 | Val Subject Acc: 0.7258
+Fold 2 | Epoch: 010 | Loss: 0.6654 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 011 | Loss: 0.6656 | Val Subject Acc: 0.6048
+Fold 2 | Epoch: 012 | Loss: 0.6650 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 013 | Loss: 0.6652 | Val Subject Acc: 0.6774
+Fold 2 | Epoch: 014 | Loss: 0.6649 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 015 | Loss: 0.6650 | Val Subject Acc: 0.7177
+Fold 2 | Epoch: 016 | Loss: 0.6645 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 017 | Loss: 0.6647 | Val Subject Acc: 0.6613
+Fold 2 | Epoch: 018 | Loss: 0.6645 | Val Subject Acc: 0.6048
+Fold 2 | Epoch: 019 | Loss: 0.6646 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 020 | Loss: 0.6647 | Val Subject Acc: 0.7177
+Fold 2 | Epoch: 021 | Loss: 0.6646 | Val Subject Acc: 0.7258
+Fold 2 | Epoch: 022 | Loss: 0.6647 | Val Subject Acc: 0.6129
+Fold 2 | Epoch: 023 | Loss: 0.6646 | Val Subject Acc: 0.6774
+Fold 2 | Epoch: 024 | Loss: 0.6646 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 025 | Loss: 0.6644 | Val Subject Acc: 0.6694
+Fold 2 | Epoch: 026 | Loss: 0.6642 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 027 | Loss: 0.6645 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 028 | Loss: 0.6648 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 029 | Loss: 0.6645 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 030 | Loss: 0.6649 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 031 | Loss: 0.6649 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 032 | Loss: 0.6647 | Val Subject Acc: 0.7016
+Fold 2 | Epoch: 033 | Loss: 0.6647 | Val Subject Acc: 0.7016
+Fold 2 | Epoch: 034 | Loss: 0.6650 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 035 | Loss: 0.6644 | Val Subject Acc: 0.6532
+Fold 2 | Epoch: 036 | Loss: 0.6647 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 037 | Loss: 0.6648 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 038 | Loss: 0.6646 | Val Subject Acc: 0.7258
+Fold 2 | Epoch: 039 | Loss: 0.6651 | Val Subject Acc: 0.6532
+Fold 2 | Epoch: 040 | Loss: 0.6651 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 041 | Loss: 0.6650 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 042 | Loss: 0.6647 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 043 | Loss: 0.6649 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 044 | Loss: 0.6649 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 045 | Loss: 0.6650 | Val Subject Acc: 0.7177
+Fold 2 | Epoch: 046 | Loss: 0.6647 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 047 | Loss: 0.6651 | Val Subject Acc: 0.7258
+Fold 2 | Epoch: 048 | Loss: 0.6648 | Val Subject Acc: 0.6290
+Fold 2 | Epoch: 049 | Loss: 0.6651 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 050 | Loss: 0.6652 | Val Subject Acc: 0.5968
+Fold 2 | Epoch: 051 | Loss: 0.6654 | Val Subject Acc: 0.6290
+Fold 2 | Epoch: 052 | Loss: 0.6649 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 053 | Loss: 0.6650 | Val Subject Acc: 0.6694
+Fold 2 | Epoch: 054 | Loss: 0.6652 | Val Subject Acc: 0.6935
+Fold 2 | Epoch: 055 | Loss: 0.6652 | Val Subject Acc: 0.7097
+Fold 2 | Epoch: 056 | Loss: 0.6653 | Val Subject Acc: 0.7016
+Fold 2 | Epoch: 057 | Loss: 0.6652 | Val Subject Acc: 0.7339
+Fold 2 | Epoch: 058 | Loss: 0.6649 | Val Subject Acc: 0.5968
+Fold 2 | Epoch: 059 | Loss: 0.6649 | Val Subject Acc: 0.6855
+Fold 2 | Epoch: 060 | Loss: 0.6650 | Val Subject Acc: 0.6935
+--- 第 2 折结束，最佳 Acc: 75.81% ---
+
+========================================
+   正在进行第 3 / 5 折训练
+========================================
+Train Subjects (19): [ 1  2  6  7  8  9 10 11 12 14 15 17 18 19 20 21 22 23 24]
+Val Subjects   (5): [ 3  4  5 13 16]
+Fold 3 | Epoch: 001 | Loss: 0.6578 | Val Subject Acc: 0.6480
+   >>> Fold 3 新高分: 64.80%
+Fold 3 | Epoch: 002 | Loss: 0.6577 | Val Subject Acc: 0.6560
+   >>> Fold 3 新高分: 65.60%
+Fold 3 | Epoch: 003 | Loss: 0.6599 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 004 | Loss: 0.6619 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 005 | Loss: 0.6640 | Val Subject Acc: 0.6000
+Fold 3 | Epoch: 006 | Loss: 0.6653 | Val Subject Acc: 0.6000
+Fold 3 | Epoch: 007 | Loss: 0.6657 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 008 | Loss: 0.6653 | Val Subject Acc: 0.6000
+Fold 3 | Epoch: 009 | Loss: 0.6642 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 010 | Loss: 0.6615 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 011 | Loss: 0.6591 | Val Subject Acc: 0.7040
+   >>> Fold 3 新高分: 70.40%
+Fold 3 | Epoch: 012 | Loss: 0.6569 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 013 | Loss: 0.6558 | Val Subject Acc: 0.6480
+Fold 3 | Epoch: 014 | Loss: 0.6563 | Val Subject Acc: 0.7200
+   >>> Fold 3 新高分: 72.00%
+Fold 3 | Epoch: 015 | Loss: 0.6557 | Val Subject Acc: 0.6400
+Fold 3 | Epoch: 016 | Loss: 0.6553 | Val Subject Acc: 0.6800
+Fold 3 | Epoch: 017 | Loss: 0.6554 | Val Subject Acc: 0.6720
+Fold 3 | Epoch: 018 | Loss: 0.6549 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 019 | Loss: 0.6550 | Val Subject Acc: 0.6320
+Fold 3 | Epoch: 020 | Loss: 0.6550 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 021 | Loss: 0.6550 | Val Subject Acc: 0.6320
+Fold 3 | Epoch: 022 | Loss: 0.6554 | Val Subject Acc: 0.6800
+Fold 3 | Epoch: 023 | Loss: 0.6556 | Val Subject Acc: 0.6240
+Fold 3 | Epoch: 024 | Loss: 0.6553 | Val Subject Acc: 0.6720
+Fold 3 | Epoch: 025 | Loss: 0.6551 | Val Subject Acc: 0.6480
+Fold 3 | Epoch: 026 | Loss: 0.6551 | Val Subject Acc: 0.6240
+Fold 3 | Epoch: 027 | Loss: 0.6549 | Val Subject Acc: 0.7200
+Fold 3 | Epoch: 028 | Loss: 0.6557 | Val Subject Acc: 0.6400
+Fold 3 | Epoch: 029 | Loss: 0.6551 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 030 | Loss: 0.6551 | Val Subject Acc: 0.6320
+Fold 3 | Epoch: 031 | Loss: 0.6548 | Val Subject Acc: 0.6880
+Fold 3 | Epoch: 032 | Loss: 0.6551 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 033 | Loss: 0.6551 | Val Subject Acc: 0.6240
+Fold 3 | Epoch: 034 | Loss: 0.6554 | Val Subject Acc: 0.6400
+Fold 3 | Epoch: 035 | Loss: 0.6551 | Val Subject Acc: 0.6560
+Fold 3 | Epoch: 036 | Loss: 0.6550 | Val Subject Acc: 0.6640
+Fold 3 | Epoch: 037 | Loss: 0.6546 | Val Subject Acc: 0.6960
+Fold 3 | Epoch: 038 | Loss: 0.6549 | Val Subject Acc: 0.6800
+Fold 3 | Epoch: 039 | Loss: 0.6551 | Val Subject Acc: 0.6400
+Fold 3 | Epoch: 040 | Loss: 0.6550 | Val Subject Acc: 0.6480
+Fold 3 | Epoch: 041 | Loss: 0.6547 | Val Subject Acc: 0.6880
+Fold 3 | Epoch: 042 | Loss: 0.6550 | Val Subject Acc: 0.6720
+Fold 3 | Epoch: 043 | Loss: 0.6550 | Val Subject Acc: 0.7040
+Fold 3 | Epoch: 044 | Loss: 0.6550 | Val Subject Acc: 0.6080
+Fold 3 | Epoch: 045 | Loss: 0.6551 | Val Subject Acc: 0.6880
+Fold 3 | Epoch: 046 | Loss: 0.6550 | Val Subject Acc: 0.6480
+Fold 3 | Epoch: 047 | Loss: 0.6552 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 048 | Loss: 0.6550 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 049 | Loss: 0.6551 | Val Subject Acc: 0.6800
+Fold 3 | Epoch: 050 | Loss: 0.6549 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 051 | Loss: 0.6555 | Val Subject Acc: 0.6640
+Fold 3 | Epoch: 052 | Loss: 0.6550 | Val Subject Acc: 0.6960
+Fold 3 | Epoch: 053 | Loss: 0.6548 | Val Subject Acc: 0.6640
+Fold 3 | Epoch: 054 | Loss: 0.6547 | Val Subject Acc: 0.6960
+Fold 3 | Epoch: 055 | Loss: 0.6548 | Val Subject Acc: 0.6400
+Fold 3 | Epoch: 056 | Loss: 0.6549 | Val Subject Acc: 0.6960
+Fold 3 | Epoch: 057 | Loss: 0.6543 | Val Subject Acc: 0.6160
+Fold 3 | Epoch: 058 | Loss: 0.6548 | Val Subject Acc: 0.6640
+Fold 3 | Epoch: 059 | Loss: 0.6543 | Val Subject Acc: 0.6240
+Fold 3 | Epoch: 060 | Loss: 0.6552 | Val Subject Acc: 0.6560
+--- 第 3 折结束，最佳 Acc: 72.00% ---
+
+========================================
+   正在进行第 4 / 5 折训练
+========================================
+Train Subjects (19): [ 1  2  3  4  5  6  7  9 10 11 12 13 14 15 16 17 19 20 22]
+Val Subjects   (5): [ 8 18 21 23 24]
+Fold 4 | Epoch: 001 | Loss: 0.6513 | Val Subject Acc: 0.6750
+   >>> Fold 4 新高分: 67.50%
+Fold 4 | Epoch: 002 | Loss: 0.6492 | Val Subject Acc: 0.6667
+Fold 4 | Epoch: 003 | Loss: 0.6497 | Val Subject Acc: 0.6917
+   >>> Fold 4 新高分: 69.17%
+Fold 4 | Epoch: 004 | Loss: 0.6487 | Val Subject Acc: 0.6083
+Fold 4 | Epoch: 005 | Loss: 0.6464 | Val Subject Acc: 0.7083
+   >>> Fold 4 新高分: 70.83%
+Fold 4 | Epoch: 006 | Loss: 0.6458 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 007 | Loss: 0.6456 | Val Subject Acc: 0.7167
+   >>> Fold 4 新高分: 71.67%
+Fold 4 | Epoch: 008 | Loss: 0.6451 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 009 | Loss: 0.6452 | Val Subject Acc: 0.7250
+   >>> Fold 4 新高分: 72.50%
+Fold 4 | Epoch: 010 | Loss: 0.6452 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 011 | Loss: 0.6450 | Val Subject Acc: 0.6417
+Fold 4 | Epoch: 012 | Loss: 0.6452 | Val Subject Acc: 0.6667
+Fold 4 | Epoch: 013 | Loss: 0.6450 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 014 | Loss: 0.6444 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 015 | Loss: 0.6451 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 016 | Loss: 0.6440 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 017 | Loss: 0.6448 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 018 | Loss: 0.6445 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 019 | Loss: 0.6445 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 020 | Loss: 0.6442 | Val Subject Acc: 0.7250
+Fold 4 | Epoch: 021 | Loss: 0.6443 | Val Subject Acc: 0.6583
+Fold 4 | Epoch: 022 | Loss: 0.6442 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 023 | Loss: 0.6440 | Val Subject Acc: 0.6667
+Fold 4 | Epoch: 024 | Loss: 0.6443 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 025 | Loss: 0.6441 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 026 | Loss: 0.6445 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 027 | Loss: 0.6438 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 028 | Loss: 0.6440 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 029 | Loss: 0.6442 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 030 | Loss: 0.6445 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 031 | Loss: 0.6443 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 032 | Loss: 0.6444 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 033 | Loss: 0.6448 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 034 | Loss: 0.6445 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 035 | Loss: 0.6440 | Val Subject Acc: 0.6833
+Fold 4 | Epoch: 036 | Loss: 0.6441 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 037 | Loss: 0.6444 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 038 | Loss: 0.6444 | Val Subject Acc: 0.6500
+Fold 4 | Epoch: 039 | Loss: 0.6441 | Val Subject Acc: 0.6500
+Fold 4 | Epoch: 040 | Loss: 0.6445 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 041 | Loss: 0.6443 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 042 | Loss: 0.6446 | Val Subject Acc: 0.6583
+Fold 4 | Epoch: 043 | Loss: 0.6442 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 044 | Loss: 0.6445 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 045 | Loss: 0.6442 | Val Subject Acc: 0.6833
+Fold 4 | Epoch: 046 | Loss: 0.6441 | Val Subject Acc: 0.6667
+Fold 4 | Epoch: 047 | Loss: 0.6443 | Val Subject Acc: 0.6667
+Fold 4 | Epoch: 048 | Loss: 0.6441 | Val Subject Acc: 0.6417
+Fold 4 | Epoch: 049 | Loss: 0.6443 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 050 | Loss: 0.6438 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 051 | Loss: 0.6444 | Val Subject Acc: 0.6917
+Fold 4 | Epoch: 052 | Loss: 0.6437 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 053 | Loss: 0.6438 | Val Subject Acc: 0.6833
+Fold 4 | Epoch: 054 | Loss: 0.6443 | Val Subject Acc: 0.7000
+Fold 4 | Epoch: 055 | Loss: 0.6442 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 056 | Loss: 0.6443 | Val Subject Acc: 0.6417
+Fold 4 | Epoch: 057 | Loss: 0.6441 | Val Subject Acc: 0.7167
+Fold 4 | Epoch: 058 | Loss: 0.6442 | Val Subject Acc: 0.7250
+Fold 4 | Epoch: 059 | Loss: 0.6447 | Val Subject Acc: 0.7083
+Fold 4 | Epoch: 060 | Loss: 0.6445 | Val Subject Acc: 0.7167
+--- 第 4 折结束，最佳 Acc: 72.50% ---
+
+========================================
+   正在进行第 5 / 5 折训练
+========================================
+Train Subjects (20): [ 1  2  3  4  5  6  8  9 10 12 13 14 16 17 18 19 21 22 23 24]
+Val Subjects   (4): [ 7 11 15 20]
+Fold 5 | Epoch: 001 | Loss: 0.6534 | Val Subject Acc: 0.6022
+   >>> Fold 5 新高分: 60.22%
+Fold 5 | Epoch: 002 | Loss: 0.6528 | Val Subject Acc: 0.5591
+Fold 5 | Epoch: 003 | Loss: 0.6539 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 004 | Loss: 0.6535 | Val Subject Acc: 0.6129
+   >>> Fold 5 新高分: 61.29%
+Fold 5 | Epoch: 005 | Loss: 0.6509 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 006 | Loss: 0.6502 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 007 | Loss: 0.6487 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 008 | Loss: 0.6487 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 009 | Loss: 0.6487 | Val Subject Acc: 0.6237
+   >>> Fold 5 新高分: 62.37%
+Fold 5 | Epoch: 010 | Loss: 0.6491 | Val Subject Acc: 0.5591
+Fold 5 | Epoch: 011 | Loss: 0.6490 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 012 | Loss: 0.6493 | Val Subject Acc: 0.6344
+   >>> Fold 5 新高分: 63.44%
+Fold 5 | Epoch: 013 | Loss: 0.6488 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 014 | Loss: 0.6487 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 015 | Loss: 0.6485 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 016 | Loss: 0.6482 | Val Subject Acc: 0.5269
+Fold 5 | Epoch: 017 | Loss: 0.6485 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 018 | Loss: 0.6493 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 019 | Loss: 0.6491 | Val Subject Acc: 0.5269
+Fold 5 | Epoch: 020 | Loss: 0.6487 | Val Subject Acc: 0.6237
+Fold 5 | Epoch: 021 | Loss: 0.6490 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 022 | Loss: 0.6492 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 023 | Loss: 0.6487 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 024 | Loss: 0.6491 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 025 | Loss: 0.6491 | Val Subject Acc: 0.5591
+Fold 5 | Epoch: 026 | Loss: 0.6494 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 027 | Loss: 0.6491 | Val Subject Acc: 0.6237
+Fold 5 | Epoch: 028 | Loss: 0.6490 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 029 | Loss: 0.6490 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 030 | Loss: 0.6488 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 031 | Loss: 0.6496 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 032 | Loss: 0.6492 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 033 | Loss: 0.6493 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 034 | Loss: 0.6494 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 035 | Loss: 0.6496 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 036 | Loss: 0.6494 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 037 | Loss: 0.6493 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 038 | Loss: 0.6498 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 039 | Loss: 0.6492 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 040 | Loss: 0.6491 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 041 | Loss: 0.6491 | Val Subject Acc: 0.5591
+Fold 5 | Epoch: 042 | Loss: 0.6495 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 043 | Loss: 0.6498 | Val Subject Acc: 0.5914
+Fold 5 | Epoch: 044 | Loss: 0.6494 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 045 | Loss: 0.6500 | Val Subject Acc: 0.5376
+Fold 5 | Epoch: 046 | Loss: 0.6494 | Val Subject Acc: 0.5484
+Fold 5 | Epoch: 047 | Loss: 0.6500 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 048 | Loss: 0.6495 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 049 | Loss: 0.6497 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 050 | Loss: 0.6498 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 051 | Loss: 0.6491 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 052 | Loss: 0.6489 | Val Subject Acc: 0.5699
+Fold 5 | Epoch: 053 | Loss: 0.6487 | Val Subject Acc: 0.5806
+Fold 5 | Epoch: 054 | Loss: 0.6489 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 055 | Loss: 0.6492 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 056 | Loss: 0.6487 | Val Subject Acc: 0.6344
+Fold 5 | Epoch: 057 | Loss: 0.6490 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 058 | Loss: 0.6484 | Val Subject Acc: 0.6022
+Fold 5 | Epoch: 059 | Loss: 0.6483 | Val Subject Acc: 0.6129
+Fold 5 | Epoch: 060 | Loss: 0.6483 | Val Subject Acc: 0.6344
+--- 第 5 折结束，最佳 Acc: 63.44% ---
+
+##################################################
+【K-Fold 交叉验证最终报告】
+##################################################
+Fold 1: 64.80%
+Fold 2: 75.81%
+Fold 3: 72.00%
+Fold 4: 72.50%
+Fold 5: 63.44%
+
+平均准确率 (Mean Acc): 69.71%
+标准差 (Std): 4.77%
+##################################################
